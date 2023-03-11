@@ -4,7 +4,7 @@
 
 ## Project Definition
 
-[ADD DEFINITION]
+The Tables project seeks to ease Hack for LA's volunteer onboarding process by automating it
 
 ## Introduction To The Project
 
