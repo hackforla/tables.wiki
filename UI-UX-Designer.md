@@ -8,7 +8,7 @@ Review the UI/UX issues on the [Project Management Board](https://github.com/hac
 
 Communicate with PM your interest in being assigned a task.
 
-Additional Reading
+**Additional Reading**
 
 This is a [generic software development lifecycle diagram](https://drive.google.com/file/d/1emxhYv9N6KuCVrG-gnqkqHdGnjhm_Qvb/view?usp=sharing) for Hack for LA. We would like to talk to you about how this project is different.
 
