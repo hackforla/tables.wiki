@@ -4,7 +4,7 @@
 
 ## Project Definition
 
-The Tables project seeks to ease Hack for LA's volunteer onboarding process by automating it
+This project aims to automate volunteer onboarding for Hack for LA’s platforms, reducing the burden on the Executive Director.
 
 ## Introduction To The Project
 
