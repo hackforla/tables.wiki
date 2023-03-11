@@ -1,3 +1,5 @@
+DRAFT NOT YET FILLED OUT
+
 Review existing copy on the [INSERT PROJECT NAME HERE](https://insert-url-here/).
 
 Review the [Figma](https://github.com/hackforla/.github-hackforla-base-repo-template/wiki/INSERT-FIGMA-LINK-HERE) for pages that are not yet published.
