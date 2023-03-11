@@ -1,6 +1,6 @@
 **_DRAFT NOT YET FILLED OUT_**. -- see the [Civic Tech Index wiki](https://github.com/civictechindex/CTI-website-frontend/wiki) for a working example.
 
-# Welcome to the [REPLACE WITH YOUR WIKI NAME] Wiki!
+# Welcome to the Tables Wiki!
 
 ## Project Definition
 
