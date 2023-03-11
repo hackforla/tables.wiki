@@ -1,6 +1,6 @@
 DRAFT NOT YET FILLED OUT
 
-Starting Checklist
+**Starting Checklist**
 
 Review the [Personas and User Stories Board](https://github.com/hackforla/.github-hackforla-base-repo-template/wiki/UI-UX-Designer).
 
