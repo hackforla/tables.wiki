@@ -10,3 +10,4 @@ More resources to be added as project progresses:
 * [AppsScript overview](https://developers.google.com/apps-script/overview)
 * [AppsScript references](https://developers.google.com/apps-script/reference) (for documentation pertaining to Google Services)
 * [AppsScript API](https://developers.google.com/apps-script/api) (for documentation pertaining to creating an API)
+* [How to use Tables Forms](https://support.google.com/area120-tables/answer/10011562?hl=en)
