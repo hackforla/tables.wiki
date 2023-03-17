@@ -4,7 +4,10 @@
 Names and what they do
 
 ### Scripts
+https://script.google.com/
 Names, what they do, and where they are located
+bonnie@hackforla.org sees some scripts in when she logs in, and there is something in the table@hackforla.org when it logs in.  But we are currently unclear what is in use
+- [Onboarding Test Form Script (in progress)](https://script.google.com/home/projects/1sKzt6ssriYGHr0ELhGbpDlV5F3B-GCoHSoipe-0ryL_nAhXDnD5cjZ6d/edit) This was found in the Issue [#1 Creating onboarding form prototype / Tables Issue ](https://github.com/hackforla/tables/issues/1) and its possible its not in use anymore.
 
 ### Database
 - Platform: Google Tables
