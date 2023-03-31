@@ -12,29 +12,29 @@ More resources to be added as project progresses:
 * [AppsScript API](https://developers.google.com/apps-script/api) (for documentation pertaining to creating an API)
 * [How to use Tables Forms](https://support.google.com/area120-tables/answer/10011562?hl=en)
 
-#### Platforms (In order of importance)
-### GitHub
+### Platforms (In order of importance)
+#### GitHub
 -
 
-### Google Drive
+#### Google Drive
 -
 
-### Google Calendar
+#### Google Calendar
 -
 
-### Slack
+#### Slack
 -
 
-### 1Password
+#### 1Password
 -
 
-### Figma
+#### Figma
 -
 
-### Google Sites
+#### Google Sites
 -
 
-### Zoom
+#### Zoom
 -
 
-### Meetup
+#### Meetup
