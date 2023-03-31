@@ -17,7 +17,7 @@ More resources to be added as project progresses:
 -
 
 #### Google Drive
--
+- Issues: [`p-feature: Google Drive`](https://github.com/hackforla/tables/labels/p-feature%3A%20Google%20Drive)
 
 #### Google Calendar
 -
