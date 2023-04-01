@@ -1,4 +1,11 @@
-DRAFT NOT YET FILLED OUT
+# Product
+
+## Handy links
+- [Milestones sorted by number](https://github.com/hackforla/tables/milestones?direction=asc&sort=title&state=open)
+- [Current Recruitment Issues]
+- [Onboarding Issues]
+
+### Getting Started
 
 Each of the resources below can be considered a work-in-progress. These resources will evolve and adapt as the team and team needs change. Feel free to open an issue with a link to whichever resource needs improvement and a description of the suggested change.
 
