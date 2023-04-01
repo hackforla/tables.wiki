@@ -4,6 +4,7 @@
 - [Milestones sorted by number](https://github.com/hackforla/tables/milestones?direction=asc&sort=title&state=open)
 - [Current Recruitment Issues]
 - [Onboarding Issues]
+- [Agendas](https://github.com/hackforla/tables/issues?q=is%3Aissue+label%3A%22feature%3A+agenda%22+is%3Aopen)
 
 ### Getting Started
 
