@@ -7,4 +7,4 @@ Tables is a db product that is attached to a Tables form that we use for onboard
 * Calendar invite for CoP
 
 
-There is a spreadsheet in Each CoP drive that pulls data from the Tables to create a subset of community members.
+There is a spreadsheet in Each CoP drive that pulls data from the Tables to create a subset of community members.  This currently resides in the CoP drive, it needs to be moved up to a CoP leads drive.
